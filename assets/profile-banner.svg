@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420" role="img" aria-labelledby="title desc">
+  <title id="title">Infernaliia — Software Developer</title>
+  <desc id="desc">A dark futuristic banner with purple and cyan neon gradients, a technical grid, and the words Infernaliia, Software Developer, Applied AI, and Systems Engineering.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080B18"/>
+      <stop offset=".55" stop-color="#11102A"/>
+      <stop offset="1" stop-color="#071A26"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A855F7"/>
+      <stop offset=".48" stop-color="#7C5CFF"/>
+      <stop offset="1" stop-color="#00D9FF"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A855F7" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#00D9FF" stop-opacity=".05"/>
+    </linearGradient>
+    <radialGradient id="glowV">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowC">
+      <stop offset="0" stop-color="#00D9FF" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#00D9FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#90A4C8" stroke-opacity=".09" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.5" fill="#9EB4D7" fill-opacity=".16"/>
+    </pattern>
+    <filter id="blur"><feGaussianBlur stdDeviation="30"/></filter>
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1400" height="420" rx="26" fill="url(#bg)"/>
+  <rect width="1400" height="420" rx="26" fill="url(#grid)"/>
+  <ellipse cx="360" cy="120" rx="420" ry="250" fill="url(#glowV)" filter="url(#blur)"/>
+  <ellipse cx="1150" cy="310" rx="360" ry="250" fill="url(#glowC)" filter="url(#blur)"/>
+
+  <g fill="none" stroke="url(#line)" stroke-width="1.5" opacity=".8">
+    <path d="M0 340H240L300 280H430"/>
+    <path d="M0 365H190L260 295H390"/>
+    <path d="M950 0V55L1015 120H1400"/>
+    <path d="M1040 0V38L1110 108H1400"/>
+    <path d="M0 74H155L205 124H270"/>
+    <path d="M1190 420V360L1250 300H1400"/>
+  </g>
+
+  <g opacity=".8" fill="none">
+    <circle cx="1115" cy="205" r="150" stroke="#8B5CF6" stroke-opacity=".28" stroke-width="1.5"/>
+    <circle cx="1115" cy="205" r="118" stroke="#00D9FF" stroke-opacity=".34" stroke-width="1.5" stroke-dasharray="4 10"/>
+    <circle cx="1115" cy="205" r="82" stroke="#A855F7" stroke-opacity=".38" stroke-width="1.5"/>
+    <path d="M1115 36V374M946 205H1284M995 85L1235 325M1235 85L995 325" stroke="#8BA3C7" stroke-opacity=".16"/>
+    <circle cx="1115" cy="205" r="9" fill="#00D9FF" filter="url(#softGlow)" stroke="none"/>
+    <circle cx="1115" cy="55" r="4" fill="#A855F7"/>
+    <circle cx="1265" cy="205" r="4" fill="#00D9FF"/>
+    <circle cx="1115" cy="355" r="4" fill="#A855F7"/>
+  </g>
+
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <rect x="88" y="82" width="286" height="34" rx="17" fill="#17152F" stroke="#8B5CF6" stroke-opacity=".65"/>
+    <circle cx="108" cy="99" r="4" fill="#00D9FF"/>
+    <text x="124" y="104" fill="#B9C4DD" font-size="12" font-weight="700" letter-spacing="2.4">DEVELOPER PROFILE / 001</text>
+
+    <text x="82" y="210" fill="#FFFFFF" font-size="78" font-weight="800" letter-spacing="2">INFERNALIIA</text>
+    <rect x="87" y="235" width="530" height="4" rx="2" fill="url(#neon)" filter="url(#softGlow)"/>
+    <text x="88" y="282" fill="#D9E3F5" font-size="22" font-weight="600" letter-spacing="3.1">SOFTWARE DEVELOPER</text>
+    <text x="88" y="321" fill="#8FA3C6" font-size="15" font-weight="500" letter-spacing="2">APPLIED AI  ·  SYSTEMS ENGINEERING  ·  FULL STACK</text>
+
+    <g transform="translate(88 355)">
+      <rect width="126" height="29" rx="14.5" fill="#16152B" stroke="#8657E8" stroke-opacity=".7"/>
+      <text x="63" y="19" text-anchor="middle" fill="#D6C7FF" font-size="11" font-weight="700" letter-spacing="1.3">BUILD</text>
+      <rect x="138" width="126" height="29" rx="14.5" fill="#101F2A" stroke="#00BFE8" stroke-opacity=".7"/>
+      <text x="201" y="19" text-anchor="middle" fill="#B8F4FF" font-size="11" font-weight="700" letter-spacing="1.3">EXPERIMENT</text>
+      <rect x="276" width="126" height="29" rx="14.5" fill="#16152B" stroke="#8657E8" stroke-opacity=".7"/>
+      <text x="339" y="19" text-anchor="middle" fill="#D6C7FF" font-size="11" font-weight="700" letter-spacing="1.3">EVOLVE</text>
+    </g>
+  </g>
+
+  <g fill="#B5C4E0" opacity=".75" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">
+    <text x="1290" y="70" text-anchor="end">SYS // ONLINE</text>
+    <text x="1290" y="90" text-anchor="end" fill="#00D9FF">[ 01 : 001 ]</text>
+    <text x="1290" y="395" text-anchor="end">INFERNALIIA.GITHUB.IO</text>
+  </g>
+  <rect x="1" y="1" width="1398" height="418" rx="25" fill="none" stroke="url(#neon)" stroke-opacity=".55" stroke-width="2"/>
+</svg>
