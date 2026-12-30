@@ -247,7 +247,7 @@ PostgreSQL · Docker · Git
 *Intelligence through experimentation.*
 
 <a href="https://github.com/infernaliia/AI-Evolution-Arena">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=infernaliia&repo=AI-Evolution-Arena&theme=dark&hide_border=true&bg_color=0D1117&title_color=BD93F9&icon_color=00D9FF&text_color=C9D1D9" width="85%" alt="AI Evolution Arena repository card" />
+<img src="assets/project-card-ai-evolution-arena.svg" width="100%" alt="AI Evolution Arena repository card" />
 </a>
 
 </div>
@@ -326,7 +326,7 @@ Self-play · Training · Performance Analytics
 
 <a href="https://github.com/infernaliia/MoneyFlow">
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=infernaliia&repo=MoneyFlow&theme=dark&hide_border=true&bg_color=0D1117&title_color=BD93F9&icon_color=00D9FF&text_color=C9D1D9" width="100%" alt="MoneyFlow repository card" />
+<img src="assets/project-card-money-flow.svg" width="100%" alt="MoneyFlow repository card" />
 
 </a>
 
@@ -349,7 +349,7 @@ Personal finance management solution featuring transaction management, monthly b
 
 <a href="https://github.com/infernaliia/AssetTrackingSystem">
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=infernaliia&repo=AssetTrackingSystem&theme=dark&hide_border=true&bg_color=0D1117&title_color=BD93F9&icon_color=00D9FF&text_color=C9D1D9" width="100%" alt="Asset Tracking System repository card" />
+<img src="assets/project-card-asset-tracking-system.svg" width="100%" alt="Asset Tracking System repository card" />
 
 </a>
 
@@ -357,11 +357,11 @@ Personal finance management solution featuring transaction management, monthly b
 
 ### 🖥️ Asset Tracking System
 
-An asset management application for tracking organizational equipment, lifecycle information, international currencies, and inventory reports.
+A PostgreSQL-backed .NET application for assets, employees, assignments, maintenance history, and inventory reporting.
 
 **TECHNOLOGIES**
 
-`C#` `.NET` `JSON` `EXCEL`
+`C#` `.NET 10` `POSTGRESQL` `EF CORE` `CLOSEDXML`
 
 <a href="https://github.com/infernaliia/AssetTrackingSystem">VIEW PROJECT →</a>
 
@@ -375,7 +375,7 @@ An asset management application for tracking organizational equipment, lifecycle
 
 <a href="https://github.com/infernaliia/PersonalPortfolio">
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=infernaliia&repo=PersonalPortfolio&theme=dark&hide_border=true&bg_color=0D1117&title_color=BD93F9&icon_color=00D9FF&text_color=C9D1D9" width="100%" alt="Personal Portfolio repository card" />
+<img src="assets/project-card-personal-portfolio.svg" width="100%" alt="Personal Portfolio repository card" />
 
 </a>
 
@@ -398,7 +398,7 @@ A modern portfolio website presenting development experience, technical skills, 
 
 <a href="https://github.com/infernaliia/AbraIlkDigital">
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=infernaliia&repo=AbraIlkDigital&theme=dark&hide_border=true&bg_color=0D1117&title_color=BD93F9&icon_color=00D9FF&text_color=C9D1D9" width="100%" alt="AbraIlkDigital repository card" />
+<img src="assets/project-card-abrailk-digital.svg" width="100%" alt="AbraIlkDigital repository card" />
 
 </a>
 
@@ -569,13 +569,28 @@ Software quality
 
 <br/>
 
-<a href="https://github.com/infernaliia">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=infernaliia&show_icons=true&hide_border=true&bg_color=0D1117&title_color=BD93F9&icon_color=00D9FF&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
-</a>
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
 
-<a href="https://github.com/infernaliia">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=infernaliia&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=BD93F9&text_color=C9D1D9" alt="Most used programming languages" />
-</a>
+<strong>PUBLIC REPOSITORIES</strong>
+
+Explore project source code, documentation, technologies and development work.
+
+<a href="https://github.com/infernaliia?tab=repositories">EXPLORE REPOSITORIES →</a>
+
+</td>
+<td width="50%" align="center" valign="top">
+
+<strong>DEVELOPMENT ACTIVITY</strong>
+
+View contribution history and recent activity directly on GitHub.
+
+<a href="https://github.com/infernaliia?tab=overview">VIEW PROFILE ACTIVITY →</a>
+
+</td>
+</tr>
+</table>
 
 <br/><br/>
 
@@ -587,7 +602,13 @@ Software quality
 
 ### Contribution Activity
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=infernaliia&bg_color=0D1117&color=C9D1D9&line=00D9FF&point=BD93F9&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+<div align="center">
+
+<a href="https://github.com/infernaliia?tab=overview">
+VIEW THE LIVE CONTRIBUTION GRAPH ON GITHUB →
+</a>
+
+</div>
 
 <br/>
 
